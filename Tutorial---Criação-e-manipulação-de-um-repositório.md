@@ -1,6 +1,6 @@
 **Tutorial: Passo-a-passo de versionamento de um repositório**
 
-**Criando uma branch remota**
+**Criando uma branch local**
 
 Iniciando o repositório através do comando “git init”.
 
