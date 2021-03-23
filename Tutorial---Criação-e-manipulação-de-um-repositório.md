@@ -18,77 +18,33 @@ Com o repositório criado é possível então adicionar novos arquivos e fazer o
 
 Com o repositório local criado e alterado, podemos agora criar um novo repositório remoto e vincular ele ao nosso repositório local.
 
-
-
-<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image4.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image4.png "image_tooltip")
-
-
-
-
-<p id="gdcalert5" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image5.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image5.png "image_tooltip")
-
+![alt_text](https://lh4.googleusercontent.com/p0fOemwPnhLvKPbCCO19JUlpj0swon-wc9vJ19i6s1dIGb9bde_d1n7lYcFeQ5xwAZWVwOr23IQvax-oGz1yK4Vfh1mPjgXjCJllkZ1fk4Er8HGIhZomyKjLt2urDp2ZlWSLU70k)
+![alt_text](https://lh6.googleusercontent.com/544Nt9GvgdSRrLWa6dd3vIEXR6eRcW3UYqf86lVMEpXfAKdlC3BuelHSDv31hNvf4oS4biNvjdArNvNWrpNXSfadZj1S0EA1Ci5ddM-qt4dd18tz0WzbUrPFTHhkFLqDfke5Y3x4)
 
 **Atualizando o repositório remoto**
 
 Com o repositório remoto vinculado e com as alterações commitadas, podemos agora atualizar o repositório remoto utilizando o comando “git push -u origin master”.
 
-
-
-<p id="gdcalert6" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image6.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert7">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image6.png "image_tooltip")
-
+![alt_text](https://lh4.googleusercontent.com/c5bpr3fKhnB4AYbIoHi2JICS0ouilpjPaKSDvFkKxuX4gy9PunH-r31aTcqkgK_AbzZG70edcku4N71TjvdeAkJrDcLwFEGmsRs-qCKAlS8svWcxSjZbPKHWu3MeOVS7KPsb21Yl)
 
 **Criando uma branch remota**
 
 Agora com as atualizações realizadas, podemos também clonar o repositório em outro local e então criar uma nova branch que será futuramente a branch remota.
 
-
-
-<p id="gdcalert7" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image7.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert8">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image7.png "image_tooltip")
-
+![alt_text](https://lh6.googleusercontent.com/QHbmbAPaPdC_q0pz4Ir3kVaRUEqeudWPUeisfjq1dT04CG5c2XYpSG1ayqG4w1fvITY7uYigjcaatqnvXvESA5Bi0RnDM1EVdYbBQ4WZ70ZAIYmd1kUsq12pWcfwJ6sIXKAmcnc0)
 
 **Realizando as alterações**
 
 Com a branch criada podemos agora realizar as simples alterações para posteriormente commitarmos.
 
-
-
-<p id="gdcalert8" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image8.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert9">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image8.png "image_tooltip")
-
+![alt_text](https://lh5.googleusercontent.com/Hogudesl6wmjdnmPcuudEKps5TRLodA5gu2gjnCPr_8wlfz5x1XodTcVV7wz8pCnSLeV_LuibC_K9xXGApO7d4-6vLRdxojARxTphTBogmdwqLL_eSHqJ2p9b6QqOoq6UVE_PH4_)
 
 **Enviando as alterações**
 
 Com a alteração realizada podemos então realizar o commit e enviar as alterações para a nossa remota dentro do repositório do Github.
 
-
-
-<p id="gdcalert9" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image9.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert10">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image9.png "image_tooltip")
-
-
-
-
-<p id="gdcalert10" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image10.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert11">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image10.png "image_tooltip")
-
+![alt_text](https://lh6.googleusercontent.com/-ixx4G35LOg9kuSMYTaWTowvfht_XRHAgZZxhwTi6gO8KWogwn-mNzELrIcL2-wHJfA40xtDGO5wrdPFJJnfsJ5kawz5E1A7ieyxzHc6ydcKcXSrqXZwY7pLzh3N-jYWvpRMijpA)
+![alt_text](https://lh4.googleusercontent.com/usUSDhHb0-7n9Mj_Mv7GoHEgGpgEzoav8Qhm5DvakuMrQyIGm9wpeP1nzNfi8cn8oLFHa2anBEfK3CNpDVR5FGPZmWAMrMdI6bVFZlM-hiOhvoi0hsEGudpq_srtfQQlFnNgj4W9)
 
 **Conclusão**
 
